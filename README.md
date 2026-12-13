@@ -5,9 +5,9 @@ Welcome to my programming practice repository!
 
 ## Student Information
 
-- **Name:Rufaida Marjan Joyeeta**
-- **Student ID:0112620615**
-- **Section:F**
+- **Name:**
+- **Student ID:**
+- **Section:**
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
 - **Trimester:**
